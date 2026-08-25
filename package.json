@@ -1,0 +1,14 @@
+{
+  "name": "gmail-smtp-mailer",
+  "version": "1.0.0",
+  "description": "Personalized email dispatching using Gmail SMTP and Nodemailer",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "send": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "nodemailer": "^6.10.0"
+  }
+}
